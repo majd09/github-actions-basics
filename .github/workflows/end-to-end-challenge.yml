@@ -2,7 +2,6 @@ name: End-to-End Pipeline
 on: [push]
 
 jobs:
-  runs-on: ubuntu-latest
   build:
     needs: ci
     runs-on: ubuntu-latest
